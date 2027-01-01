@@ -1,4 +1,15 @@
-# Getting Started with Create React App
+# Shopping Cart
+
+React project with add, search and view screens. The app uses React Router, and Axios is included in the dependencies.
+
+## Local development
+
+```bash
+npm install
+npm start
+```
+
+The route map in `src/App.js` is `/`, `/search` and `/View`. Use the route casing as written.
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
